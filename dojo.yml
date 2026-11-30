@@ -12,4 +12,12 @@ modules:
     import:
       dojo: linux-luminarium
       module: paths
-    
+    id: commands
+    import:
+      dojo: linux-luminarium
+      moudle: commands
+    id: man
+    import:
+      dojo: linux-luminarium
+      moudle: man
+
